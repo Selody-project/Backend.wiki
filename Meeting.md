@@ -7,7 +7,7 @@
 - 승우
   - 지난 한 주간 진행 상황
      - swagger 오류 해결 중
-     - 이전 코드 typescripts로 이전 중.
+     - 이전 코드 typescript로 이전 중.
   - 한주간 계획
      - swagger 수정 완료 및 그룹 일정 후보군 알고리즘 보강
 
