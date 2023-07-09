@@ -40,6 +40,7 @@
     - N/A
 - 한솔
   - 지난 한 주간 진행 상황
-    - N/A
+    - 초기 세팅 및 테스트
+    - utils, config, controller 코드 migration to typescript
   - 한주간 계획
     - N/A
