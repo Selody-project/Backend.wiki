@@ -32,6 +32,8 @@
      - ISSUE#114 api/group/:id 기능 구현 (디테일한 부분 수정 필요)
   - 한주간 계획
      - ISSUE#114 코드 및 기존 작성중인 ISSUE#70 코드, typescript로 migration 및 merge.
+     - errors, middleware 파일 typescript로 migration.
+     - 커뮤니티 관련 기능 DB설계, ERD 작성
 
 - 하니
   - 지난 한 주간 진행 상황
