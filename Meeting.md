@@ -13,9 +13,9 @@
 
 - 하니
   - 지난 한 주간 진행 상황
-    - N/A
+    - userSetup 에서 개인일정 공유 여부 controller 작성
   - 한주간 계획
-    - N/A
+    - userSetup 에서 개인일정 공유 여부 controller 작성
 - 한솔
   - 지난 한 주간 진행 상황
     - N/A
@@ -35,9 +35,9 @@
 
 - 하니
   - 지난 한 주간 진행 상황
-    - N/A
+    - userSetup 에서 개인일정 공유 여부 controller 작성
   - 한주간 계획
-    - N/A
+    - userSetup 에서 개인일정 공유 여부 controller 작성
 - 한솔
   - 지난 한 주간 진행 상황
     - 초기 세팅 및 테스트
